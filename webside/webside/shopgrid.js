@@ -65,7 +65,7 @@ function render(array) {
        <a class="more" href="./detailss.html?id=${element.id}">
          <li class="cards__list">
          <div class="img__wrapper">
-          <img class="img__item" src=${element.img}>
+          <img class="img__item" src="${element.img}">
          </div>
          <p class="p__card1">${element.name}</p>
           <span>🟠🟣🟢</span>
