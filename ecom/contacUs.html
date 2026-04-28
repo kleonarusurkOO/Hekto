@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="shortcut icon" href="" type="image/x-icon" />
+    <link rel="stylesheet" href="./style_2.css" />
+
+    <!-- (fontawesome link) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- (end fontawesome link) -->
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/izitoast@1.4.0/dist/css/iziToast.min.css">
+  </head>
+  <body>
+     <header class="header1">
+      <div class="header1__wrapper">
+        <div class="informations">
+        <div class="gmail__wrap">
+          <i class="fa-solid fa-envelope"></i>
+          <p class="gmail__p">rdsunshine@gmail.com</p>
+        </div>
+        <div class="gmail__wrap">
+          <i class="fa-solid fa-phone"></i>
+          <p class="phone__p">(12345)67890</p>
+        </div>
+ </div>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+             <select id="languageSwitcher" class="nav__section">
+    <option value="en">English</option>
+    <option value="ru">Русский</option>
+    <option value="uz">O'zbek</option>
+  </select>
+            </li>
+              <li class="nav__item">
+              <p class="nav__txt">USD</p>
+              <i class="fa-solid fa-angle-down"></i>
+            </li>
+              <li class="nav__item">
+              <a href="/webside/webside/register.html" class="nav__txt login">Log in</a>
+              <i class="fa-solid fa-angle-down"></i>
+            </li>
+              <li class="nav__item">
+              <p class="nav__txt">Wishlist</p>
+              <i class="fa-solid fa-angle-down"></i>
+            </li>
+          </ul>
+        </nav>
+       
+      </div>
+     </header>
+
+    <header class="header">
+      <div class="container">
+        <div class="header__wrapper">
+          <div class="header__logo">
+            <img class="header__logo" src="./img/Hekto.svg" alt="logotip" />
+          </div>
+          <nav class="nav">
+            <ul class="header__list">
+                <a href="/index.html" class="header__item home">Home</a>
+             <select class="pages" id="pages" onchange="location = this.value;">
+    <option selected disabled>Pages</option>
+    <option value="/webside/webside/shopgrid.html">Shop Grid</option>
+    <option value="/webside/webside/register.html">My Accaunt</option>
+    <option value="/order/aboutUs.html">About Us</option>
+</select>
+                <a href="/webside/webside/shopgrid.html" class="header__item">Products</a>
+                <a href="/index.html" class="header__item">Blog</a>
+                <a href="/ecom/shoplist.html" class="header__item">Shop</a>
+                <a href="/ecom/contacUs.html" class="header__item">Contact</a>
+            </ul>
+          </nav>
+
+          <div class="input__wrapper">
+  <input type="search" class="input" />
+  <button class="search">
+    <i class="fa-solid fa-magnifying-glass"></i>
+  </button>
+</div>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero__wrapper">
+          <h1>Contact Us</h1>
+          <p>Home.Pages.<span>Contact Us</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact_us">
+      <div class="container">
+        <div class="contact_us__wrapper">
+          <div class="left_side">
+            <div class="circles">
+              <button class="color-btn blue-btn"></button>
+              <button class="color-btn pink-btn"></button>
+              <button class="color-btn cyan-btn"></button>
+            </div>
+
+            <form class="form">
+              <div class="input_row">
+                <input class="name"  type="text" placeholder="Your Name*" />
+                <input class="email"type="email" placeholder="Your E-mail" />
+              </div>
+
+              <textarea placeholder="Type Your Message*"></textarea>
+
+              <button class="btn">Send Mail</button>
+              
+            </form>
+          </div>
+
+          <div class="right_side">
+            <div class="wrapper__info">
+              <div class="wrapper__items">
+                <button class="color-btn blue-btn"></button>
+                <div class="texts">
+                  <p>Tel: 877-67-88-99</p>
+                  <p>E-Mail: shop@store.com</p>
+                </div>
+              </div>
+
+              <div class="wrapper__items">
+                <button class="color-btn pink-btn"></button>
+                <div class="texts">
+                  <p>Support Forum</p>
+                  <p>For over 24hr</p>
+                </div>
+              </div>
+
+              <div class="wrapper__items">
+                <button class="color-btn orange-btn"></button>
+                <div class="texts">
+                  <p>20 Margaret st, London</p>
+                  <p>Great britain, 3NM98-LK</p>
+                </div>
+              </div>
+
+              <div class="wrapper__items">
+                <button class="color-btn green-btn"></button>
+                <div class="texts">
+                  <p>Free standard shipping</p>
+                  <p>on all orders.</p>
+                </div>
+              </div>
+            </div>
+
+            <img
+              src="./img/Group 124 (1).svg"
+              alt="contact image"
+              class="contact_img"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__wrapper">
+          <div class="footer__col">
+            <img src="./img/Hekto.svg" alt="logo" class="footer__logo" />
+
+            <div class="footer__input">
+              <input type="text" placeholder="Enter Email Address" />
+              <button>Sign Up</button>
+            </div>
+
+            <p class="footer__text">Contact Info</p>
+            <p class="footer__text">
+              17 Princess Road, London, Greater London NW1 8JR, UK
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <h3>Categories</h3>
+            <ul>
+              <li>Laptops & Computers</li>
+              <li>Cameras & Photography</li>
+              <li>Smart Phones & Tablets</li>
+              <li>Video Games & Consoles</li>
+              <li>Waterproof Headphones</li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h3>Customer Care</h3>
+            <ul>
+              <li>My Account</li>
+              <li>Discount</li>
+              <li>Returns</li>
+              <li>Orders History</li>
+              <li>Order Tracking</li>
+            </ul>
+          </div>
+
+          <div class="footer__col">
+            <h3>Pages</h3>
+            <ul>
+              <li>Blog</li>
+              <li>Browse the Shop</li>
+              <li>Category</li>
+              <li>Pre-Built Pages</li>
+              <li>WooCommerce Pages</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">©Webecy - All Rights Reserved</div>
+    </footer>
+
+    <script src="./app_2.js"></script>
+    <script src="/bot/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/izitoast@1.4.0/dist/js/iziToast.min.js"></script>
+  </body>
+</html>

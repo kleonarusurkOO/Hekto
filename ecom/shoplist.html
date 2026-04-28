@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="shortcut icon" href="" type="image/x-icon" />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- (fontawesome link) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- (end fontawesome link) -->
+  </head>
+  <body>
+
+      <header class="header1">
+      <div class="header1__wrapper">
+        <div class="informations">
+        <div class="gmail__wrap">
+          <i class="fa-solid fa-envelope"></i>
+          <p class="gmail__p">rdsunshine@gmail.com</p>
+        </div>
+        <div class="gmail__wrap">
+          <i class="fa-solid fa-phone"></i>
+          <p class="phone__p">(12345)67890</p>
+        </div>
+ </div>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+             <select id="languageSwitcher" class="nav__section">
+    <option value="en">English</option>
+    <option value="ru">Русский</option>
+    <option value="uz">O'zbek</option>
+  </select>
+            </li>
+              <li class="nav__item">
+              <p class="nav__txt">USD</p>
+              <i class="fa-solid fa-angle-down"></i>
+            </li>
+              <li class="nav__item">
+              <a href="/webside/webside/register.html" class="nav__txt login">Log in</a>
+              <i class="fa-solid fa-angle-down"></i>
+            </li>
+              <li class="nav__item">
+              <p class="nav__txt">Wishlist</p>
+              <i class="fa-solid fa-angle-down"></i>
+            </li>
+          </ul>
+        </nav>
+       
+      </div>
+     </header>
+
+    <header class="header">
+      <div class="container">
+        <div class="header__wrapper">
+          <div class="header__logo">
+            <img class="header__logo" src="./img/Hekto.svg" alt="logotip" />
+          </div>
+          <nav class="nav">
+            <ul class="header__list">
+                <a href="/index.html" class="header__item home">Home</a>
+             <select class="pages" id="pages" onchange="location = this.value;">
+    <option selected disabled>Pages</option>
+    <option value="/webside/webside/shopgrid.html">Shop Grid</option>
+    <option value="/webside/webside/register.html">My Accaunt</option>
+    <option value="/order/aboutUs.html">About Us</option>
+</select>
+                <a href="/webside/webside/shopgrid.html" class="header__item">Products</a>
+                <a href="/index.html" class="header__item">Blog</a>
+                <a href="./shoplist.html" class="header__item">Shop</a>
+                <a href="./contacUs.html" class="header__item">Contact</a>
+            </ul>
+          </nav>
+
+          <div class="input__wrapper">
+  <input type="search" class="input" />
+  <button class="search">
+    <i class="fa-solid fa-magnifying-glass"></i>
+  </button>
+</div>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+       <div class="hero__wrapper">
+         <h1>Shop List</h1>
+        <p>Home.Pages.<span>Shop List</span></p>
+       </div>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="wrapper">
+        <div class="title_shop-list">
+          <h2 class="title">Ecommerce Acceories & fashion item</h2>
+          <p>About 9,620 result (0.62 seconds)</p>
+        </div>
+
+        <div class="fashion">
+          <div class="filter">
+            <div class="filter__left">
+              <div class="filter__item">
+                <p>Per Page:</p>
+                <input type="number" />
+              </div>
+
+              <div class="filter__item">
+                <p>Sort By:</p>
+                <input type="text" value="Best Match" />
+              </div>
+
+              <div class="filter__item">
+                <p>View:</p>
+                <div class="view-icons">
+                  <i class="fa-solid fa-table-cells"></i>
+                  <i class="fa-solid fa-bars"></i>
+                </div>
+              </div>
+            </div>
+
+            <div class="filter__right">
+              <input type="text" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="shop_list">
+      <div class="container">
+      <ul class="list">
+        <li class="item">
+          <img class="shop_list_img" src="./img/Rectangle 32.svg" alt="" />
+          <div>
+            <h3>Accumsan tincidunt</h3>
+            <div class="circle">
+              <button class="color-btn orange-btn"></button>
+              <button class="color-btn pink-btn"></button>
+              <button class="color-btn blue-btn"></button>
+            </div>
+            <div>
+              <p>$26.00</p>
+              <del class="del">$52.00</del>
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+            </div>
+            <p>
+              Designed for everyday comfort, this product combines a modern look with
+              lightweight materials, making it perfect for daily wear.
+            </p>
+            <div>
+              <a href="/cart/cart/cart.html"><i class="fa-solid fa-cart-shopping cart"></i></a>
+              <i class="fa-solid fa-heart"></i>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+          </div>
+        </li>
+
+        <li class="item">
+          <img class="shop_list_img" src="./img/Rectangle 32 (2).svg" alt="" />
+          <div>
+            <h3>In nulla</h3>
+            <div class="circle">
+              <button class="color-btn orange-btn"></button>
+              <button class="color-btn pink-btn"></button>
+              <button class="color-btn blue-btn"></button>
+            </div>
+            <div>
+              <p>$26.00</p>
+              <del class="del">$52.00</del>
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+            </div>
+            <p>
+              A minimalist design crafted with high-quality materials, offering both
+              durability and style for everyday use.
+            </p>
+            <div>
+              <a href="/cart/cart/cart.html"><i class="fa-solid fa-cart-shopping cart"></i></a>
+              <i class="fa-solid fa-heart"></i>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+          </div>
+        </li>
+
+        <li class="item">
+          <img class="shop_list_img" src="./img/Rectangle 32 (3).svg" alt="" />
+          <div>
+            <h3>Vel sem</h3>
+            <div class="circle">
+              <button class="color-btn orange-btn"></button>
+              <button class="color-btn pink-btn"></button>
+              <button class="color-btn blue-btn"></button>
+            </div>
+            <div>
+              <p>$26.00</p>
+              <del class="del">$52.00</del>
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+            </div>
+            <p>
+              A stylish and elegant piece designed to enhance your look while providing
+              long-lasting comfort throughout the day.
+            </p>
+            <div>
+              <a href="/cart/cart/cart.html"><i class="fa-solid fa-cart-shopping cart"></i></a>
+              <i class="fa-solid fa-heart"></i>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+          </div>
+        </li>
+
+        <li class="item">
+          <img class="shop_list_img" src="./img/Rectangle 32 (4).svg" alt="" />
+          <div>
+            <h3>Porttitor cum</h3>
+            <div class="circle">
+              <button class="color-btn orange-btn"></button>
+              <button class="color-btn pink-btn"></button>
+              <button class="color-btn blue-btn"></button>
+            </div>
+            <div>
+              <p>$26.00</p>
+              <del class="del">$52.00</del>
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+            </div>
+            <p>
+              Built for simplicity and comfort, this product offers a clean design
+              suitable for any casual or semi-formal outfit.
+            </p>
+            <div>
+              <a href="/cart/cart/cart.html"><i class="fa-solid fa-cart-shopping cart"></i></a>
+              <i class="fa-solid fa-heart"></i>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+          </div>
+        </li>
+
+        <li class="item">
+          <img class="shop_list_img" src="./img/Rectangle 32 (5).svg" alt="" />
+          <div>
+            <h3>Nunc in</h3>
+            <div class="circle">
+              <button class="color-btn orange-btn"></button>
+              <button class="color-btn pink-btn"></button>
+              <button class="color-btn blue-btn"></button>
+            </div>
+            <div>
+              <p>$26.00</p>
+              <del class="del">$52.00</del>
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+            </div>
+            <p>
+              Lightweight and ergonomically designed, ensuring maximum comfort and
+              flexibility for everyday activities.
+            </p>
+            <div>
+             <a href="/cart/cart/cart.html"><i class="fa-solid fa-cart-shopping cart"></i></a>
+              <i class="fa-solid fa-heart"></i>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+          </div>
+        </li>
+
+        <li class="item">
+          <img class="shop_list_img" src="./img/Rectangle 32 (6).svg" alt="" />
+          <div>
+            <h3>Vitae Facilisis</h3>
+            <div class="circle">
+              <button class="color-btn orange-btn"></button>
+              <button class="color-btn pink-btn"></button>
+              <button class="color-btn blue-btn"></button>
+            </div>
+            <div>
+              <p>$26.00</p>
+              <del class="del">$52.00</del>
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+            </div>
+            <p>
+              A perfect blend of classic and modern style, making it suitable for any
+              occasion and personal style.
+            </p>
+            <div>
+              <a href="/cart/cart/cart.html"><i class="fa-solid fa-cart-shopping cart"></i></a>
+              <i class="fa-solid fa-heart"></i>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+          </div>
+        </li>
+
+        <li class="item">
+          <img class="shop_list_img" src="./img/Rectangle 32 (7).svg " alt="" />
+          <div>
+            <h3>Curabitur lectus</h3>
+            <div class="circle">
+              <button class="color-btn orange-btn"></button>
+              <button class="color-btn pink-btn"></button>
+              <button class="color-btn blue-btn"></button>
+            </div>
+            <div>
+              <p>$26.00</p>
+              <del class="del">$52.00</del>
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+              <img src="./img/ant-design_star-filled.svg" alt="" />
+            </div>
+            <p>
+              Crafted with attention to detail, this modern product delivers both
+              aesthetic appeal and everyday functionality.
+            </p>
+            <div>
+             <a href="/cart/cart/cart.html"><i class="fa-solid fa-cart-shopping cart"></i></a>
+              <i class="fa-solid fa-heart"></i>
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+          </div>
+        </li>
+      </div>
+      </ul>
+    </section>
+
+    <img class="img1174" src="./img/image 1174.png" alt="" />
+
+    <footer class="footer">
+      <div class="container ">
+        <div class="footer__wrapper">        
+        <div class="footer__col">
+          <img src="./img/Hekto.svg" alt="logo" class="footer__logo" />
+
+          <div class="footer__input">
+            <input type="text" placeholder="Enter Email Address" />
+            <button>Sign Up</button>
+          </div>
+
+          <p class="footer__text">Contact Info</p>
+          <p class="footer__text">
+            17 Princess Road, London, Greater London NW1 8JR, UK
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h3>Categories</h3>
+          <ul>
+            <li>Laptops & Computers</li>
+            <li>Cameras & Photography</li>
+            <li>Smart Phones & Tablets</li>
+            <li>Video Games & Consoles</li>
+            <li>Waterproof Headphones</li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3>Customer Care</h3>
+          <ul>
+            <li>My Account</li>
+            <li>Discount</li>
+            <li>Returns</li>
+            <li>Orders History</li>
+            <li>Order Tracking</li>
+          </ul>
+        </div>
+
+        <div class="footer__col">
+          <h3>Pages</h3>
+          <ul>
+            <li>Blog</li>
+            <li>Browse the Shop</li>
+            <li>Category</li>
+            <li>Pre-Built Pages</li>
+            <li>WooCommerce Pages</li>
+          </ul>
+        </div>
+       </div>
+      </div>
+
+      <div class="footer__bottom">©Webecy - All Rights Reserved</div>
+    </footer>
+    <script src="./app1.js"></script>
+  </body>
+</html>

@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Gasoek+One&family=Handlee&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Jost:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nanum+Pen+Script&family=Nata+Sans:wght@100..900&family=Paytone+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Rose:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+       <header class="header1">
+      <div class="header1__wrapper">
+        <div class="informations">
+        <div class="gmail__wrap">
+          <i class="fa-solid fa-envelope"></i>
+          <p class="gmail__p">rdsunshine@gmail.com</p>
+        </div>
+        <div class="gmail__wrap">
+          <i class="fa-solid fa-phone"></i>
+          <p class="phone__p">(12345)67890</p>
+        </div>
+ </div>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+             <select id="languageSwitcher" class="nav__section">
+    <option value="en">English</option>
+    <option value="ru">Русский</option>
+    <option value="uz">O'zbek</option>
+  </select>
+            </li>
+              <li class="nav__item">
+              <p class="nav__txt">USD</p>
+              <i class="fa-solid fa-angle-down"></i>
+            </li>
+              <li class="nav__item">
+              <a href="/webside/webside/register.html" class="nav__txt log">Log in</a>
+              <i class="fa-solid fa-angle-down"></i>
+            </li>
+              <li class="nav__item">
+              <p class="nav__txt">Wishlist</p>
+              <i class="fa-solid fa-angle-down"></i>
+            </li>
+          </ul>
+        </nav>
+       
+      </div>
+     </header>
+
+   <div class="container">
+      <header class="header">
+      <div class="wrapper">
+          <div class="logo">
+            <img src="./assets/logo (3).svg" alt="logotip">
+        </div>
+        <nav class="nav">
+            <ul class="header__list">
+                <a href="./index.html" class="header__item home">Home</a>
+             <select class="pages" id="pages" onchange="location = this.value;">
+    <option selected disabled>Pages</option>
+    <option value="/webside/webside/shopgrid.html">Shop Grid</option>
+    <option value="/webside/webside/register.html">My Accaunt</option>
+    <option value="/order/aboutUs.html">About Us</option>
+</select>
+                <a href="./webside/webside/shopgrid.html" class="header__item">Products</a>
+                <a href="#blog" class="header__item">Blog</a>
+                <a href="./ecom/shoplist.html" class="header__item">Shop</a>
+                <a href="/ecom/contacUs.html" class="header__item">Contact</a>
+            </ul>
+        </nav>
+
+      </div>
+  
+
+  <div class="input__wrapper">
+  <input type="search" class="input" />
+  <button class="search">
+    <i class="fa-solid fa-magnifying-glass"></i>
+  </button>
+</div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero__wrapper">
+          <div class="hero__info">
+            <p class="hero__suptitle">Best Furniture For Your Castle....</p>
+            <h1 class="hero__title">New Furniture Collection
+              Trends in 2020</h1>
+              <p class="hero__subtitle">Discover stylish and modern furniture designed to bring comfort and elegance to your home.</p>
+               <a href="./ecom/shoplist.html" class="hero__btn">Shop now</a>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="products" id="pages">
+        <div class="products__wrapper">
+          <h1 class="products__title">Featured Products</h1>
+
+          <ul class="products__list">
+            <li class="products__item">
+              <div class="card products__card" style="width: 24rem;">
+  <div class="img__wrapper ">
+    <img src="./assets/whitechair.png" class="card-img-top img w-75  align-self-center" alt="...">
+  </div>
+
+  <div class="card-body">
+    <p class="card-text">Cantilever chair</p>
+    <br>
+    <p class="code">Code - Y523201</p>
+    <p class="cost">$42.00</p>
+  </div>
+</div>
+            </li>
+            <li class="products__item">
+              <div class="card products__card" style="width: 20rem;">
+  <div class="img__wrapper">
+    <img src="/webside/webside/assets/image 1 (2).svg" class="img_h card-img-top img w-75 align-self-center" alt="...">
+  </div>
+  <div class="card-body">
+    <p class="card-text">Cantilever chair</p>
+    <br>
+    <p class="code">Code - Y523201</p>
+    <p class="cost">$42.00</p>
+  </div>
+</div>
+            </li>
+              <li class="products__item">
+              <div class="card products__card" style="width: 22rem;">
+ <div class="img__wrapper">
+   <img src="./assets/bluechair.png" class="card-img-top img w-75 r" alt="...">
+ </div>
+  <div class="card-body">
+     <p class="card-text">Cantilever chair</p>
+    <br>
+    <p class="code">Code - Y523201</p>
+    <p class="cost">$42.00</p>
+
+  </div>
+</div>
+
+            </li>
+               <li class="products__item">
+              <div class="card products__card" style="width: 22rem;">
+  <img src="./assets/whitesoftchair.png" class="card-img-top img w-100" alt="...">
+  <div class="card-body">
+     <p class="card-text">Cantilever chair</p>
+    <br>
+    <p class="code">Code - Y523201</p>
+    <p class="cost">$42.00</p>
+
+          </ul>
+        </div>
+
+      </section>
+
+      <section class="latestProducts" id="products">
+        <div class="latestProducts__wrapper">
+          <h1 class="latestProducts__title">Leatest Products</h1>
+          <ul class="latestProducts__list">
+            <li class="latestProducts__item txt">New Arrival</li>
+            <li class="latestProducts__item txt">Best seller</li>
+            <li class="latestProducts__item txt">Featured</li>
+            <li class="latestProducts__item txt">Special Offer</li>
+          </ul>
+
+          <ul class="latest__list">
+            <li class="latest__item">
+              <img class="img__u" src="./assets/image 1166.png" alt="chair">
+              <p class="list__title">Comfort Handy Craft</p>
+              <p class="list__sum">$42.00</p>
+              <del class="list__sumDeleted">$58.00</del>
+            </li>
+            <li class="latest__item">
+               <img class="img__u" src="./assets/image 15.png" alt="chair">
+              <p class="list__title">Comfort Handy Craft</p>
+              <p class="list__sum">$38.00</p>
+              <del class="list__sumDeleted">$40.00</del>
+            </li>
+            <li class="latest__item">
+               <img class="img__u" src="./image 3 (1).svg" alt="chair">
+              <p class="list__title">Comfort Handy Craft</p>
+              <p class="list__sum">$41.00</p>
+              <del class="list__sumDeleted">$45.00</del>
+            </li>
+   
+            <li class="latest__item">
+               <img class="img__u" src="./assets/image 32 (1).png" alt="chair">
+              <p class="list__title">Comfort Handy Craft</p>
+              <p class="list__sum">$37.00</p>
+              <del class="list__sumDeleted">$42.00</del>
+            </li>
+            <li class="latest__item">
+               <img class="img__u" src="./image 1168 (1).svg" alt="chair">
+              <p class="list__title">Comfort Handy Craft</p>
+              <p class="list__sum">$42.00</p>
+              <del class="list__sumDeleted">$48.00</del>
+            </li>
+            <li class="latest__item">
+               <img class="img__u" src="./assets/image 23.png" alt="chair">
+              <p class="list__title">Comfort Handy Craft</p>
+              <p class="list__sum">$49.00</p>
+              <del class="list__sumDeleted">$50.00</del>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="shopex">
+        <div class="shopex__wrapper">
+          <h2 class="shopex__title">What Shopex Offer!</h2>
+
+          <ul class="shopex__list">
+            <li class="shopex__items">
+              <div class="img__div"><img class="shopex__img" src="./assets/free-delivery 1.svg" alt=""></div>
+                <h2 class="shopex__subtitle">Free delivery</h2>
+    <p class="shopex__overwiew">We deliver your orders quickly and completely free of charge. Enjoy a fast and reliable service every time.</p></li>
+
+            <li class="shopex__items"?>
+              <div class="img__div"><img class="shopex__img" src="./assets//cashback 1.svg" alt=""></div>
+                <h2 class="shopex__subtitle">Cashback</h2>
+ <p class="shopex__overwiew">Get cashback on every purchase and save on your next orders. Don’t miss out on great deals.</p>
+            </li>
+            <li class="shopex__items">
+              <div class="img__div"><img class="shopex__img" src="./assets/premium-quality 1.svg" alt=""></div>
+                <h2 class="shopex__subtitle">Hight condition</h2>
+                 <p class="shopex__overwiew">Our products meet high-quality standards to ensure the best experience for you.</p></li>
+
+            <li class="shopex__items">
+              <div class="img__div"><img class="shopex__img" src="./assets/24-hours-support 1.svg" alt=""></div>
+                <h2 class="shopex__subtitle">24/7 Support</h2>
+              <p class="shopex__overwiew">Our support team is available 24/7 to assist you anytime you need help.</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="wrapper__features">
+          <div class="img__wrapperr">
+            <img class="img__features" src="./assets/Home-Stylish-Club-Sofa-Chair-Pleated-Sofa-Armchair-with-Golden-Legs 1.png" alt="">
+
+          </div>
+          <div class="info__features">
+            <h2 class="features__title">
+              Unique Features Of leatest &
+              Trending Poducts
+            </h2>
+            <ul class="list__features">
+              <li class="features__items">All frames constructed with hardwood solids and laminates</li>
+              <li class="features__items">Reinforced with double wood dowels, glue, screw - nails corner 
+blocks and machine nails</li>
+              <li class="features__items">Arms, backs and seats are structurally reinforced</li>
+            </ul>
+           <div class="sub__info">
+             <div class="link__wrap">
+               <a class="link" href="#"> Add to Cart</a>
+            </div>
+          <div class="sub__info-text"> 
+             <p class="subtitles">B&B Italian Sofa</p>
+            <p class="link__narx">$32.00</p></div>
+           </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="trending">
+        <div class="trending__wrapper">
+          <h2 class="trending__title">Trending Products</h2>
+           <ul class="latest__list">
+            <li class="latest__item">
+              <img class="img" src="./assets/image 1166.png" alt="chair">
+              <p class="list__title">Comfort Handy Craft</p>
+              <p class="list__sum">$46.00</p>
+              <del class="list__sumDeleted">$48.00</del>
+            </li>
+            <li class="latest__item">
+               <img class="img" src="./assets/image 1170.png" alt="chair">
+              <p class="list__title">Comfort Handy Craft</p>
+              <p class="list__sum">$38.00</p>
+              <del class="list__sumDeleted">$40.00</del>
+            </li>
+            <li class="latest__item">
+               <img class="img" src="./assets/image 31.png" alt="chair">
+              <p class="list__title">Comfort Handy Craft</p>
+              <p class="list__sum">$43.00</p>
+              <del class="list__sumDeleted">$45.00</del>
+            </li>
+            <li class="latest__item">
+               <img class="img" src="./assets/image 32 (1).png" alt="chair">
+              <p class="list__title">Comfort Handy Craft</p>
+              <p class="list__sum">$43.00</p>
+              <del class="list__sumDeleted">$45.00</del>
+            </li>
+        </div>
+      </section>
+
+      <section class="allproducts">
+        <div class="allproducts__wrapper">
+          <ul class="allproducts__list">
+            <li class="allproductsMain__item blue">
+             <div class="allproductsmain__info">
+               <h4 class="allproducts__title">23% off in all products</h4>
+              <p class="allproducts__txt">shop now</p>
+             </div>
+              <img src="./assets/image 1162.png" alt="" class="allproducta__img">
+            </li>
+            <li class="allproductsMain__item pink">
+              
+               <div class="allproductsmain__info">
+               <h4 class="allproducts__title">23% off in all products</h4>
+              <p class="allproducts__txt">shop now</p>
+
+             </div>
+              <img src="./assets/image 1161.png" alt="" class="allproducta__img1">
+            </li>
+            <li class="allproductsMain__item">
+                <ul class="allproductssub__list">
+                  <li class="allproducts__subitem">
+                    <img src="./assets/image 30.png" alt="" class="allproducts__subimg">
+                    <div class="allproducts__info">
+                      <p class="allproductssub__p">Executive Seat chair</p>
+                       <p class="allproductssub__narx">$33.00</p>
+                    </div>
+                  </li>
+                  <li class="allproducts__subitem">
+                    <img src="./assets/image 28.png" alt="" class="allproducts__subimg">
+                    <div class="allproducts__info">
+                      <p class="allproductssub__p">Executive Seat chair</p>
+                       <p class="allproductssub__narx">$33.00</p>
+                  </li>
+                  <li class="allproducts__subitem">
+                    <img src="./assets/image 19.png" alt="" class="allproducts__subimg">
+                    <div class="allproducts__info">
+                      <p class="allproductssub__p">Executive Seat chair</p>
+                       <p class="allproductssub__narx">$33.00</p>
+                  </li>
+                </ul>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="Discount">
+        <div class="discount__wrapper">
+         <div class="discount__header">
+           <h2 class="discount__title">
+            Discount Item
+          </h2>
+
+          <ul class="discount__list">
+            <li class="discount__item">
+              <a href="#" class="discount__href">Wood chair</a>
+            </li>
+            <li class="discount__item">
+                <a href="#" class="discount__href">Plastic chair</a>
+            </li>
+            <li class="discount__item">
+                <a href="#" class="discount__href">Sofa Collection</a>
+            </li>
+          </ul>
+         </div>
+          <div class="discount__info">
+            <div class="discount__texts">
+                  <h3 class="discount__info-title">
+                  20% Discount Of All Products
+                </h3>
+                <p class="discount__subtitle">
+                  Eams Sofa Compact
+                </p>
+                <p class="discount__info-subinfo">
+                Enjoy comfort and elegance with our Eams Sofa Compact. A perfect blend of modern design and everyday functionality.  
+                </p>
+                <ul class="discount__sublist">
+                  <li class="discount__subitem">
+                    <i class="fa-solid fa-check "></i>
+                    <p class="item__txt-discount">
+                      Material expose like metals
+                    </p>
+                  </li>
+
+                    <li class="discount__subitem">
+                    <i class="fa-solid fa-check "></i>
+                    <p class="item__txt-discount">
+                     Simple neutral colours.
+                    </p>
+                  </li>
+
+                    <li class="discount__subitem">
+                    <i class="fa-solid fa-check "></i>
+                    <p class="item__txt-discount">
+                    Clear lines and geomatric figures
+                    </p>
+                  </li>
+
+                    <li class="discount__subitem">
+                    <i class="fa-solid fa-check "></i>
+                    <p class="item__txt-discount">
+                    Material expose like metals
+                    </p>
+
+                  </li>
+
+                </ul>
+
+                 <a href="/ecom/shoplist.html" class="discount__btn">Shop now</a>
+            </div>
+
+               
+                <img src="./assets/discount.png" alt="chair" class="discount__img">
+          </div>
+          
+        </div>
+      </section>
+
+      <section class="categories">
+        <div class="categories__wrapper">
+          <h1 class="categories__title">
+            Top Categories
+          </h1>
+
+          <div class="categories__info">
+            <ul class="categories__list">
+              <li class="categories__item">
+                <div class="img__wrappers">
+                  <img class="categories__img" src="./assets/categoriesimg1.png" alt="chair">
+                   
+                </div>
+                <div class="item__info">
+                  <p class="categories__txt">Mini LCW Chair</p>
+                  <p class="price">$56.00</p>
+                </div>
+
+              </li>
+              <li class="categories__item">
+               <div class="img__wrappers">
+                  <img class="categories__img" src="./assets/categoriesimg2.png" alt="chair">
+               
+                </div>
+                <div class="item__info">
+                  <p class="categories__txt">Mini LCW Chair</p>
+                  <p class="price">$56.00</p>
+                </div>
+              </li>
+              <li class="categories__item">
+                <div class="img__wrappers">
+                  <img class="categories__img" src="./assets/image 1170.png" alt="chair">
+             
+                </div>
+                <div class="item__info">
+                  <p class="categories__txt">Mini LCW Chair</p>
+                  <p class="price">$56.00</p>
+                </div>
+              </li>
+              <li class="categories__item">
+                  <div class="img__wrappers">
+                  <img class="categories__img" src="./assets/categoriesimg1.png" alt="chair">
+                
+                </div>
+                <div class="item__info">
+                  <p class="categories__txt">Mini LCW Chair</p>
+                  <p class="price">$56.00</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="update">
+        <div class="update__wrapper">
+          <h2 class="update__title">Get Leatest Update By Subscribe <br>
+our Newslater</h2>
+        <a href="./ecom/shoplist.html" class="update__button">shop now</a>
+        </div>
+      </section>
+
+      <img src="./assets/logos.png" alt="" class="imgss">
+
+      <section class="tops" id="blog">
+        <div class="tops__wrapper">
+          <h2 class="tops__title">
+           Leatest Blog
+          </h2>
+
+          <ul class="tops__list">
+            <li class="tops__item">
+              <img src="./assets/2dcYhvbHV-M (1).png" alt="" class="tops__img">
+              <div class="top__info">
+               <p class="top__titletext">
+                  Top esssential Trends in 2021
+                </p>
+                <p class="top__infosub">
+                  More off this less hello samlande lied much
+                 over tightly circa horse taped mightly
+                </p>
+   <div class="share"><a href="/order/aboutUs.html" class="readmore">Read more</a><i class="fa-solid fa-share"></i></div>
+              </div>
+            </li>
+
+              <li class="tops__item">
+              <img src="./assets/Frame 3.png" alt="" class="tops__img">
+              <div class="top__info">
+                <p class="top__titletext">
+                  Top esssential Trends in 2021
+                </p>
+                <p class="top__infosub">
+                  More off this less hello samlande lied much
+                 over tightly circa horse taped mightly
+                </p>
+   <div class="share"><a href="/order/aboutUs.html" class="readmore">Read more</a><i class="fa-solid fa-share"></i></div>
+              </div>
+            </li>
+
+              <li class="tops__item">
+              <img src="./assets/2dcYhvbHV-M (1).png" alt="" class="tops__img">
+              <div class="top__info">
+                <p class="top__titletext">
+                  Top esssential Trends in 2021
+                </p>
+                <p class="top__infosub">
+                  More off this less hello samlande lied much
+                 over tightly circa horse taped mightly
+                </p>
+               <div class="share"><a href="/order/aboutUs.html" class="readmore">Read more</a><i class="fa-solid fa-share"></i></div>
+              </div>
+            </li>
+        
+          </ul>
+        </div>
+      </section>
+    </main>
+
+   
+   </div>
+    <footer class="footer">
+  <div class="container footer__wrapper">
+    
+    <div class="footer__col">
+      <img src="./assets/logo (3).svg" alt="logo" class="footer__logo">
+
+      <div class="footer__input">
+        <input type="text" placeholder="Enter Email Address">
+        <button>Sign Up</button>
+      </div>
+
+      <p class="footer__text">Contact Info</p>
+      <p class="footer__text">
+        17 Princess Road, London, Greater London NW1 8JR, UK
+      </p>
+    </div>
+
+    <div class="footer__col">
+      <h3>Categories</h3>
+      <ul>
+        <li>Laptops & Computers</li>
+        <li>Cameras & Photography</li>
+        <li>Smart Phones & Tablets</li>
+        <li>Video Games & Consoles</li>
+        <li>Waterproof Headphones</li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h3>Customer Care</h3>
+      <ul>
+        <li>My Account</li>
+        <li>Discount</li>
+        <li>Returns</li>
+        <li>Orders History</li>
+        <li>Order Tracking</li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h3>Pages</h3>
+      <ul>
+        <li>Blog</li>
+        <li>Browse the Shop</li>
+        <li>Category</li>
+        <li>Pre-Built Pages</li>
+        <li>WooCommerce Pages</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer__bottom">
+    ©Webecy - All Rights Reserved
+  </div>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>

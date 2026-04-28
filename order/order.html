@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order</title>
+    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<body>
+    <header class="header1">
+      <div class="header1__wrapper">
+        <div class="informations">
+        <div class="gmail__wrap">
+          <i class="fa-solid fa-envelope"></i>
+          <p class="gmail__p">rdsunshine@gmail.com</p>
+        </div>
+        <div class="gmail__wrap">
+          <i class="fa-solid fa-phone"></i>
+          <p class="phone__p">(12345)67890</p>
+        </div>
+ </div>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+             <select id="languageSwitcher" class="nav__section">
+    <option value="en">English</option>
+    <option value="ru">Русский</option>
+    <option value="uz">O'zbek</option>
+  </select>
+            </li>
+              <li class="nav__item">
+              <p class="nav__txt">USD</p>
+              <i class="fa-solid fa-angle-down"></i>
+            </li>
+              <li class="nav__item">
+              <a href="/webside/webside/register.html" class="nav__txt log">Log in</a>
+              <i class="fa-solid fa-angle-down"></i>
+            </li>
+              <li class="nav__item">
+              <p class="nav__txt">Wishlist</p>
+              <i class="fa-solid fa-angle-down"></i>
+            </li>
+          </ul>
+        </nav>
+       
+      </div>
+     </header>
+
+   <div class="container">
+
+    <header class="header">
+      <div class="wrapper">
+          <div class="logo">
+            <img src="./assets/Hekto.svg" alt="logotip">
+        </div>
+        <nav class="nav">
+            <ul class="header__list">
+                <a href="/index.html" class="header__item home">Home</a>
+             <select class="pages" id="pages" onchange="location = this.value;">
+    <option selected disabled>Pages</option>
+    <option value="/webside/webside/shopgrid.html">Shop Grid</option>
+    <option value="/webside/webside/register.html">My Accaunt</option>
+    <option value="./aboutUs.html">About Us</option>
+</select>
+                <a href="/webside/webside/shopgrid.html" class="header__item">Products</a>
+                <a href="/index.html" class="header__item">Blog</a>
+                <a href="/ecom/shoplist.html" class="header__item">Shop</a>
+                <a href="/ecom/contacUs.html" class="header__item">Contact</a>
+            </ul>
+        </nav>
+
+      </div>
+  
+
+  <div class="input__wrapper">
+  <input type="search" class="input" />
+  <button class="search">
+    <i class="fa-solid fa-magnifying-glass"></i>
+  </button>
+</div>
+    </header>
+
+    <section class="hero">
+      
+       <div class="hero__wrapper">
+         <h1>Order completed</h1>
+        <p>Home.Pages.<span>Order completed</span></p>
+       </div>
+      
+    </section>
+
+    <section class="order">
+    <div class="order__wrapper">  
+       <img src="./assets/galochka.svg" alt="\/" class="order__img">
+      <h2 class="order__competed">Your Order Is Completed! </h2>
+      <p class="order__txt">Thank you for your order! Your order is being processed and will be completed within 3-6
+     hours. You will receive an email confirmation when your order is completed.
+</p>
+    <a href="/index.html"><button class="btns">Contiune shopping</button></a>
+  </div>
+    </section>
+
+       <img class="logos" src="./assets/logos.svg" alt="#">
+    </div>
+
+ 
+
+    <footer class="footer">
+  <div class="container footer__wrapper">
+    
+    <div class="footer__col">
+      <img src="./assets/Hekto.svg" alt="logo" class="footer__logo">
+
+      <div class="footer__input">
+        <input type="text" placeholder="Enter Email Address">
+        <button>Sign Up</button>
+      </div>
+
+      <p class="footer__text">Contact Info</p>
+      <p class="footer__text">
+        17 Princess Road, London, Greater London NW1 8JR, UK
+      </p>
+    </div>
+
+    <div class="footer__col">
+      <h3>Categories</h3>
+      <ul>
+        <li>Laptops & Computers</li>
+        <li>Cameras & Photography</li>
+        <li>Smart Phones & Tablets</li>
+        <li>Video Games & Consoles</li>
+        <li>Waterproof Headphones</li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h3>Customer Care</h3>
+      <ul>
+        <li>My Account</li>
+        <li>Discount</li>
+        <li>Returns</li>
+        <li>Orders History</li>
+        <li>Order Tracking</li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h3>Pages</h3>
+      <ul>
+        <li>Blog</li>
+        <li>Browse the Shop</li>
+        <li>Category</li>
+        <li>Pre-Built Pages</li>
+        <li>WooCommerce Pages</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer__bottom">
+    ©Webecy - All Rights Reserved
+  </div>
+</footer>
+</body>
+</html>

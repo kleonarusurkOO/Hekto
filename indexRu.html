@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Gasoek+One&family=Handlee&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Jost:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Nanum+Pen+Script&family=Nata+Sans:wght@100..900&family=Paytone+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Rose:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+       <header class="header1">
+      <div class="header1__wrapper">
+        <div class="informations">
+        <div class="gmail__wrap">
+          <i class="fa-solid fa-envelope"></i>
+          <p class="gmail__p">rdsunshine@gmail.com</p>
+        </div>
+        <div class="gmail__wrap">
+          <i class="fa-solid fa-phone"></i>
+          <p class="phone__p">(12345)67890</p>
+        </div>
+ </div>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li class="nav__item">
+             <select id="languageSwitcher" class="nav__section">
+    <option value="ru">Русский</option>
+    <option value="en">English</option>
+    <option value="uz">O'zbek</option>
+  </select>
+            </li>
+              <li class="nav__item">
+              <p class="nav__txt">USD</p>
+              <i class="fa-solid fa-angle-down"></i>
+            </li>
+              <li class="nav__item">
+              <p class="nav__txt">Войти</p>
+              <i class="fa-solid fa-angle-down"></i>
+            </li>
+              <li class="nav__item">
+              <p class="nav__txt">Вишлист</p>
+              <i class="fa-solid fa-angle-down"></i>
+            </li>
+          </ul>
+        </nav>
+       
+      </div>
+     </header>
+   <div class="container">
+
+
+
+    <header class="header">
+      <div class="wrapper">
+          <div class="logo">
+            <img src="./assets/logo (3).svg" alt="logotip">
+        </div>
+        <nav class="nav">
+            <ul class="header__list">
+                <li class="header__item home">Дом</li>
+                <li class="header__item">Листы</li>
+                <li class="header__item">Ассортимент</li>
+                <li class="header__item">Блог</li>
+                <li class="header__item">Магазин</li>
+                <li class="header__item">Контакты</li>
+            </ul>
+        </nav>
+
+      </div>
+  
+
+  <div class="input__wrapper">
+    <input type="search" class="input">
+    <i class="fa-solid fa-magnifying-glass search"></i>
+  </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__wrapper">
+          <div class="hero__info">
+            <p class="hero__suptitle">Лучшая мебель для вашего дома. . .</p>
+            <h1 class="hero__title">Новая коллекция мебели
+              Тренды в 2020</h1>
+              <p class="hero__subtitle">Откройте для себя стильную и современную мебель, созданную для комфорта и элегантности вашего дома.</p>
+               <button class="hero__btn">Купить сейчас</button>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="products">
+        <div class="products__wrapper">
+          <h1 class="products__title">Популярные товары</h1>
+
+          <ul class="products__list">
+            <li class="products__item">
+              <div class="card products__card" style="width: 18rem;">
+  <div class="img__wrapper ">
+    <img src="./assets/whitechaiir.png" class="card-img-top img w-75  align-self-center" alt="...">
+  </div>
+
+  <div class="card-body">
+    <p class="card-text">Cantilever chair</p>
+    <br>
+    <p class="code">Код - Y523201</p>
+    <p class="cost">$42.00</p>
+  </div>
+</div>
+            </li>
+            <li class="products__item">
+              <div class="card products__card" style="width: 18rem;">
+  <img src="./assets/whitesoftchair.png" class="card-img-top img w-100" alt="...">
+  <div class="card-body">
+    <p class="card-text">Консольный стул</p>
+    <br>
+    <p class="code">Код - Y523201</p>
+    <p class="cost">$42.00</p>
+  </div>
+</div>
+            </li>
+              <li class="products__item">
+              <div class="card products__card" style="width: 18rem;">
+ <div class="img__wrapper">
+   <img src="./assets/bluechair.png" class="card-img-top img w-75 r" alt="...">
+ </div>
+  <div class="card-body">
+     <p class="card-text">Консольный стул</p>
+    <br>
+    <p class="code">Код - Y523201</p>
+    <p class="cost">$42.00</p>
+
+  </div>
+</div>
+
+            </li>
+               <li class="products__item">
+              <div class="card products__card" style="width: 18rem;">
+  <img src="./assets/whitesoftchair.png" class="card-img-top img w-100" alt="...">
+  <div class="card-body">
+     <p class="card-text">Консольный стул</p>
+    <br>
+    <p class="code">Код - Y523201</p>
+    <p class="cost">$42.00</p>
+
+          </ul>
+        </div>
+
+      </section>
+
+      <section class="latestProducts">
+        <div class="latestProducts__wrapper">
+          <h1 class="latestProducts__title">Товары со скидкой</h1>
+          <ul class="latestProducts__list">
+            <li class="latestProducts__item">новые поступления</li>
+            <li class="latestProducts__item">Лучшие цены</li>
+            <li class="latestProducts__item">Популярные</li>
+            <li class="latestProducts__item">Специальные предложения</li>
+          </ul>
+
+          <ul class="latest__list">
+            <li class="latest__item">
+              <img class="img" src="./assets/image 1166.png" alt="chair">
+              <p class="list__title">Комфортное кресло</p>
+              <p class="list__sum">$42.00</p>
+              <del class="list__sumDeleted">$48.00</del>
+            </li>
+            <li class="latest__item">
+               <img class="img" src="./assets/image 32 (2).png" alt="chair">
+              <p class="list__title">Мягкое кресло</p>
+              <p class="list__sum">$42.00</p>
+              <del class="list__sumDeleted">$48.00</del>
+            </li>
+            <li class="latest__item">
+               <img class="img" src="./assets/image 23.png" alt="chair">
+              <p class="list__title">Коттон Кресло</p>
+              <p class="list__sum">$42.00</p>
+              <del class="list__sumDeleted">$48.00</del>
+            </li>
+   
+            <li class="latest__item">
+               <img class="img" src="./assets/image 32 (1).png" alt="chair">
+              <p class="list__title">Кресло</p>
+              <p class="list__sum">$42.00</p>
+              <del class="list__sumDeleted">$48.00</del>
+            </li>
+            <li class="latest__item">
+               <img class="img" src="./assets/image 32 (2).png" alt="chair">
+              <p class="list__title">Кресло Хэнди</p>
+              <p class="list__sum">$42.00</p>
+              <del class="list__sumDeleted">$48.00</del>
+            </li>
+            <li class="latest__item">
+               <img class="img" src="./assets/image 1170.png" alt="chair">
+              <p class="list__title">Цветное Кенди кресло</p>
+              <p class="list__sum">$42.00</p>
+              <del class="list__sumDeleted">$48.00</del>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="shopex">
+        <div class="shopex__wrapper">
+          <h2 class="shopex__title">Что Шоппекс вам предлагает!</h2>
+
+          <ul class="shopex__list">
+            <li class="shopex__items">
+              <div class="img__div"><img class="shopex__img" src="./assets/free-delivery 1.svg" alt=""></div>
+                <h2 class="shopex__subtitle">Быстрая доставка</h2>
+    <p class="shopex__overwiew">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Massa purus gravida.</p></li>
+
+            <li class="shopex__items">
+              <div class="img__div"><img class="shopex__img" src="./assets//cashback 1.svg" alt=""></div>
+                <h2 class="shopex__subtitle">Большой кэшбэк</h2>
+ <p class="shopex__overwiew">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Massa purus gravida.</p></li>
+
+            <li class="shopex__items">
+              <div class="img__div"><img class="shopex__img" src="./assets/premium-quality 1.svg" alt=""></div>
+                <h2 class="shopex__subtitle">Лучшее качество</h2>
+                 <p class="shopex__overwiew"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Massa purus gravida.</p></li>
+
+            <li class="shopex__items">
+              <div class="img__div"><img class="shopex__img" src="./assets/24-hours-support 1.svg" alt=""></div>
+                <h2 class="shopex__subtitle">Служба поддержки 24/7</h2>
+              <p class="shopex__overwiew">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Massa purus gravida.</p></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="wrapper__features">
+          <div class="img__wrapperr">
+            <img class="img__features" src="./assets/Home-Stylish-Club-Sofa-Chair-Pleated-Sofa-Armchair-with-Golden-Legs 1.png" alt="">
+
+          </div>
+          <div class="info__features">
+            <h2 class="features__title">
+              Уникальные особенности новейших и самых популярных товаров.
+            </h2>
+            <ul class="list__features">
+              <li class="features__items">Все рамы изготовлены из массива древесины и ламината.</li>
+              <li class="features__items">Усиление двойными деревянными дюбелями, клеем, шурупами, гвоздями, угловыми блоками и машинными гвоздями.</li>
+              <li class="features__items">Подлокотники, спинки и сиденья имеют усиленную конструкцию.</li>
+            </ul>
+           <div class="sub__info">
+             <div class="link__wrap">
+               <a class="link" href="#">Добавить в корзину</a>
+            </div>
+          <div class="sub__info-text"> 
+             <p class="subtitles">B&B Итальянсий диван</p>
+            <p class="link__narx">$32.00</p></div>
+           </div>
+          </div>
+
+        </div>
+      </section>
+
+      <section class="trending">
+        <div class="trending__wrapper">
+          <h2 class="trending__title">Популярные товары</h2>
+           <ul class="latest__list">
+            <li class="latest__item">
+              <img class="img" src="./assets/whitechair.png" alt="chair">
+              <p class="list__title">Comfort Handy Craft</p>
+              <p class="list__sum">$42.00</p>
+              <del class="list__sumDeleted">$48.00</del>
+            </li>
+            <li class="latest__item">
+               <img class="img" src="./assets/image 1170.png" alt="chair">
+              <p class="list__title">Comfort Handy Craft</p>
+              <p class="list__sum">$42.00</p>
+              <del class="list__sumDeleted">$48.00</del>
+            </li>
+            <li class="latest__item">
+               <img class="img" src="./assets/image 31.png" alt="chair">
+              <p class="list__title">Comfort Handy Craft</p>
+              <p class="list__sum">$42.00</p>
+              <del class="list__sumDeleted">$48.00</del>
+            </li>
+            <li class="latest__item">
+               <img class="img" src="./assets/image 32 (1).png" alt="chair">
+              <p class="list__title">Comfort Handy Craft</p>
+              <p class="list__sum">$42.00</p>
+              <del class="list__sumDeleted">$48.00</del>
+            </li>
+        </div>
+      </section>
+
+      <section class="allproducts">
+        <div class="allproducts__wrapper">
+          <ul class="allproducts__list">
+            <li class="allproductsMain__item">
+             <div class="allproductsmain__info">
+               <h4 class="allproducts__title">23% скидка на все товары</h4>
+              <p class="allproducts__txt">Купить сейчас</p>
+             </div>
+              <img src="./assets/image 1162.png" alt="" class="allproducta__img">
+            </li>
+            <li class="allproductsMain__item">
+              
+               <div class="allproductsmain__info">
+               <h4 class="allproducts__title">23% скидка на все товарыs</h4>
+              <p class="allproducts__txt">Купить сейчас</p>
+
+             </div>
+              <img src="./assets/image 1161.png" alt="" class="allproducta__img1">
+            </li>
+            <li class="allproductsMain__item">
+                <ul class="allproductssub__list">
+                  <li class="allproducts__subitem">
+                    <img src="./assets/image 30.png" alt="" class="allproducts__subimg">
+                    <div class="allproducts__info">
+                      <p class="allproductssub__p">Executive Seat chair</p>
+                       <p class="allproductssub__narx">$33.00</p>
+                    </div>
+                  </li>
+                  <li class="allproducts__subitem">
+                    <img src="./assets/image 28.png" alt="" class="allproducts__subimg">
+                    <div class="allproducts__info">
+                      <p class="allproductssub__p">Executive Seat chair</p>
+                       <p class="allproductssub__narx">$33.00</p>
+                  </li>
+                  <li class="allproducts__subitem">
+                    <img src="./assets/image 19.png" alt="" class="allproducts__subimg">
+                    <div class="allproducts__info">
+                      <p class="allproductssub__p">Executive Seat chair</p>
+                       <p class="allproductssub__narx">$33.00</p>
+                  </li>
+                </ul>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="Discount">
+        <div class="discount__wrapper">
+         <div class="discount__header">
+           <h2 class="discount__title">
+            Товары со скидкой
+          </h2>
+
+          <ul class="discount__list">
+            <li class="discount__item">
+              <a href="#" class="discount__href">Деревянный стул</a>
+            </li>
+            <li class="discount__item">
+                <a href="#" class="discount__href">Пластиковый стул</a>
+            </li>
+            <li class="discount__item">
+                <a href="#" class="discount__href">Коллекция диванов</a>
+            </li>
+          </ul>
+         </div>
+          <div class="discount__info">
+            <div class="discount__texts">
+                  <h3 class="discount__info-title">
+                  20% Скидка для всез товаров
+                </h3>
+                <p class="discount__subtitle">
+                  Комплект кресел
+                </p>
+                <p class="discount__info-subinfo">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eu eget feugiat habitasse nec, bibendum condimentum.
+                </p>
+                <ul class="discount__sublist">
+                  <li class="discount__subitem">
+                    <i class="fa-solid fa-check "></i>
+                    <p class="item__txt-discount">
+                      Материалы, подверженные воздействию окружающей среды, как металлы.
+                    </p>
+                  </li>
+
+                    <li class="discount__subitem">
+                    <i class="fa-solid fa-check "></i>
+                    <p class="item__txt-discount">
+                     Простые природные цвета.
+                    </p>
+                  </li>
+
+                    <li class="discount__subitem">
+                    <i class="fa-solid fa-check "></i>
+                    <p class="item__txt-discount">
+                    Четкие линии и геометрические фигуры
+                    </p>
+                  </li>
+
+                    <li class="discount__subitem">
+                    <i class="fa-solid fa-check "></i>
+                    <p class="item__txt-discount">
+                       Материалы, подверженные воздействию окружающей среды, как металлы.
+                    </p>
+
+                  </li>
+
+                </ul>
+
+                 <button class="discount__btn">Shop now</button>
+            </div>
+
+               
+                <img src="./assets/discount.png" alt="chair" class="discount__img">
+          </div>
+          
+        </div>
+      </section>
+
+      <section class="categories">
+        <div class="categories__wrapper">
+          <h1 class="categories__title">
+            Топовые категории
+          </h1>
+
+          <div class="categories__info">
+            <ul class="categories__list">
+              <li class="categories__item">
+                <div class="img__wrappers">
+                  <img class="categories__img" src="./assets/categoriesimg1.png" alt="chair">
+                  <a href="#" class="viewshop">Магазин</a>
+                </div>
+                <div class="item__info">
+                  <p class="categories__txt">Мини LCW стул</p>
+                  <p class="price">$56.00</p>
+                </div>
+
+              </li>
+              <li class="categories__item">
+               <div class="img__wrappers">
+                  <img class="categories__img" src="./assets/categoriesimg2.png" alt="chair">
+                  <a href="#" class="viewshop">Магазинp</a>
+                </div>
+                <div class="item__info">
+                  <p class="categories__txt">Mini LCW Chair</p>
+                  <p class="price">$56.00</p>
+                </div>
+              </li>
+              <li class="categories__item">
+                <div class="img__wrappers">
+                  <img class="categories__img" src="./assets/image 1170.png" alt="chair">
+                  <a href="#" class="viewshop">Магазин</a>
+                </div>
+                <div class="item__info">
+                  <p class="categories__txt">Mini LCW Chair</p>
+                  <p class="price">$56.00</p>
+                </div>
+              </li>
+              <li class="categories__item">
+                  <div class="img__wrappers">
+                  <img class="categories__img" src="./assets/categoriesimg1.png" alt="chair">
+                  <a href="#" class="viewshop">Магазин</a>
+                </div>
+                <div class="item__info">
+                  <p class="categories__txt">Mini LCW Chair</p>
+                  <p class="price">$56.00</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="update">
+        <div class="update__wrapper">
+          <h2 class="update__title">Получайте последние обновления, подписавшись на нашу рассылку <br>
+Наша новостная рассылка</h2>
+        <a href="#" class="update__button">Купить</a>
+        </div>
+      </section>
+
+      <img src="./assets/logos.png" alt="" class="imgss">
+
+      <section class="tops">
+        <div class="tops__wrapper">
+          <h2 class="tops__title">
+           Последний блог
+          </h2>
+
+          <ul class="tops__list">
+            <li class="tops__item">
+              <img src="./assets/2dcYhvbHV-M (1).png" alt="" class="tops__img">
+              <div class="top__info">
+                <p class="top__titletext">
+                  Главные тренды 2021 года
+                </p>
+                <p class="top__infosub">
+               
+                </p>
+                <a href="#" class="readmore">Узнать больше</a>
+              </div>
+            </li>
+
+              <li class="tops__item">
+              <img src="./assets/Frame 3.png" alt="" class="tops__img">
+              <div class="top__info">
+                <p class="top__titletext">
+                  Главные тренды 2021 года
+                </p>
+                <p class="top__infosub">
+                  More off this less hello samlande lied much
+                 over tightly circa horse taped mightly
+                </p>
+                <a href="#" class="readmore">Узнать больше</a>
+              </div>
+            </li>
+
+              <li class="tops__item">
+              <img src="./assets/2dcYhvbHV-M (1).png" alt="" class="tops__img">
+              <div class="top__info">
+                <p class="top__titletext">
+                   Главные тренды 2021 года
+                </p>
+                <p class="top__infosub">
+                  More off this less hello samlande lied much
+                 over tightly circa horse taped mightly
+                </p>
+                <a href="#" class="readmore">Узнать больше</a>
+              </div>
+            </li>
+        
+          </ul>
+        </div>
+      </section>
+    </main>
+
+   
+   </div>
+    <footer class="footer">
+  <div class="container footer__wrapper">
+    
+    <div class="footer__col">
+      <img src="./img/Hekto.svg" alt="logo" class="footer__logo">
+
+      <div class="footer__input">
+        <input type="text" placeholder="Enter Email Address">
+        <button>Зарегистрироваться</button>
+      </div>
+
+      <p class="footer__text">Контктная информация</p>
+      <p class="footer__text">
+        17 Princess Road, London, Greater London NW1 8JR, UK
+      </p>
+    </div>
+
+    <div class="footer__col">
+      <h3>Categories</h3>
+      <ul>
+        <li>Laptops & Computers</li>
+        <li>Cameras & Photography</li>
+        <li>Smart Phones & Tablets</li>
+        <li>Video Games & Consoles</li>
+        <li>Waterproof Headphones</li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h3>Customer Care</h3>
+      <ul>
+        <li>My Account</li>
+        <li>Discount</li>
+        <li>Returns</li>
+        <li>Orders History</li>
+        <li>Order Tracking</li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h3>Pages</h3>
+      <ul>
+        <li>Blog</li>
+        <li>Browse the Shop</li>
+        <li>Category</li>
+        <li>Pre-Built Pages</li>
+        <li>WooCommerce Pages</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer__bottom">
+    ©Webecy - All Rights Reserved
+  </div>
+</footer>
+
+<script src="./scriptru.js"></script>
+</body>
+</html>
