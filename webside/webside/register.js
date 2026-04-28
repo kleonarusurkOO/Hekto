@@ -11,6 +11,7 @@ form.addEventListener('submit', (e) => {
     iziToast.error({
     title: 'Error',
     message: 'Malumot kiriting',
+     position: 'topRight',
 });
 
 return
@@ -19,6 +20,7 @@ return
         iziToast.error({
             title: 'Error',
             message: 'Nickname must be at least 3 characters',
+             position: 'topRight',
          
         });
         return;
@@ -28,6 +30,7 @@ return
     iziToast.error({
       title: 'Error',
       message: 'Bunday gmail mavjud emas',
+       position: 'topRight',
     });
     return;
   }
