@@ -131,7 +131,9 @@ body {
   outline: none;
   padding: 0 12px;
 }
-
+.inp{
+  padding: 8px 16px;
+}
 .search {
   width: 52px;
   height: 100%;
