@@ -19,7 +19,7 @@ function renderCart() {
         wrapper.innerHTML += `
         <div class="cart-item" data-index="${index}">
             <div class="product">
-                <img src="${item.img || './assets/default.jpg'}">
+                <img src="${item.img}">
                 <div>
                     <p>${item.name}</p>
                     <small>Size: XL</small>
